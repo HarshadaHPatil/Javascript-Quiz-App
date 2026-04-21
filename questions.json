@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Paris", "Berlin", "Madrid", "Rome"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which language is used for web apps?",
+    "options": ["Python", "Java", "C++", "JavaScript"],
+    "correctAnswer": 3
+  },
+  {
+    "question": "What does CSS stand for?",
+    "options": ["Creative Style System", "Computer Style Sheets", "Cascading Style Sheets", "Colorful Style Sheets"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Jupiter", "Mars", "Earth", "Saturn"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is 5 × 3?",
+    "options": ["15", "10", "20", "25"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which company developed Windows?",
+    "options": ["Google", "Apple", "IBM", "Microsoft"],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Which HTML tag is used for hyperlinks?",
+    "options": ["link tag", "a tag", "href tag", "h1 tag"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which data type stores true/false values?",
+    "options": ["Number", "String", "Array", "Boolean"],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Which keyword declares a variable in JavaScript?",
+    "options": ["define", "var", "let", "const"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which tag is used to display an image in HTML?",
+    "options": ["src tag", "pic tag", "img tag", "image tag"],
+    "correctAnswer": 2
+  }
+]
